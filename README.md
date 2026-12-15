@@ -2,7 +2,7 @@
 
 Prints VectorCam specimen ID sheets: rows of ID labels (for example `AIA001` to `AIA080`), a 15 mm reference, and the name and program of the person who printed them.
 
-**Open the tool: https://vectorcamhardware.github.io/IDPrinter/**
+**Open the tool: https://vectorcam-hardware.github.io/IDPrinter/**
 
 This repository holds only the published page. Every printed range is recorded in the print log, a Google Sheet behind a Google Apps Script web app, so automatic prefixes are never printed twice.
 
